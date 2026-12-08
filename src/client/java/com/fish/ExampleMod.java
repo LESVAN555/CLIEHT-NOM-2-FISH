@@ -50,3 +50,5 @@ public class ExampleMod implements ClientModInitializer {
 
         context.fill(x, y, x + width, y + height, -872415232);
     
+    }
+}

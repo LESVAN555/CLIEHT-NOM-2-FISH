@@ -15,11 +15,8 @@
 	"icon": "assets/modid/icon.png",
 	"environment": "*",
 	"entrypoints": {
-  "main": [
-    "com.fish.ExampleMod"
-  ],
   "client": [
-    "com.fish.FishClient"
+    "com.fish.ExampleMod"
   ]
 },
 	"mixins": [

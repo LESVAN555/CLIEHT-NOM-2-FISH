@@ -18,7 +18,6 @@ public class ExampleMod implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        // Регистрируем Левый Shift
         openMenuKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.fish.open_menu",
                 InputUtil.Type.KEYSYM,
@@ -26,18 +25,15 @@ public class ExampleMod implements ClientModInitializer {
                 "category.fish.main"
         ));
 
-        // Обработка нажатия
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openMenuKey.wasPressed()) {
                 isVisible = !isVisible;
             }
         });
 
-        // Отрисовка меню
         HudRenderCallback.EVENT.register(ExampleMod::renderMenu);
     }
 
-    // Метод для рисования прямоугольника
     public static void renderMenu(DrawContext context, RenderTickCounter tickCounter) {
         if (!isVisible) return;
 

@@ -48,5 +48,5 @@ public class ExampleMod implements ClientModInitializer {
         int x = (screenWidth - width) / 2;
         int y = (screenHeight - height) / 2;
 
-        context.fill(x, y, x + width, y + height, 0xCC000000);
+        context.fill(x, y, x + width, y + height, -872415232);
     
